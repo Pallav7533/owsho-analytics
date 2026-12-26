@@ -1,0 +1,4 @@
+@import "tailwindcss";
+:root { color-scheme: light; }
+body { background: #f3f5f8; color: #142038; font-family: "IBM Plex Sans", system-ui, sans-serif; }
+@media print { @page { size: A4 landscape; margin: 10mm; } * { print-color-adjust: exact; } }
